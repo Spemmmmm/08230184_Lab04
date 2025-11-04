@@ -1,0 +1,193 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All About Me - Sangay Pem</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: #cce7ff;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            background-color: #53b0e6;
+            color: white;
+            padding: 30px 0;
+            font-size: 2.5em;
+            font-weight: bold;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: #e6f0ff;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .row {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            flex: 1 1 45%;
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 15px;
+            min-height: 120px;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .box img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .label {
+            font-weight: bold;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        textarea, input {
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            padding: 8px;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            font-size: 1em;
+        }
+
+        .full-width {
+            flex: 1 1 100%;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #4da6ff;
+            color: white;
+            margin-top: 40px;
+            box-shadow: 0px -2px 10px rgba(0,0,0,0.1);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #ff69b4;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ff1493;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    All About Me
+</header>
+
+<div class="container">
+    <div class="card row">
+        <div class="box">
+            <span class="label">How I Look:</span>
+            {% if profile.photo %}
+                <img src="{% static 'spJourney/images/mypic.jpg' %}" alt="My Photo">
+            {% else %}
+                <img src="{% static 'spJourney/images/mypic.jpg' %}" alt="Default Photo">
+            {% endif %}
+        </div>
+
+        <div class="box">
+            <span class="label">Name:</span>
+<input type="text" value="Sangay Pem" readonly>
+                        
+            <span class="label">Age:</span>
+            <input type="text" value="{{ 22 }}" readonly>
+
+            <span class="label">Birthday:</span>
+            <input type="text" value="August 16, 2003" readonly>
+
+            <span class="label">From:</span>
+<input type="text" value="Zhemgang" readonly>
+
+<span class="label">CID:</span>
+<input type="text" value="12004004661" readonly>
+
+
+<span class="label">Height:</span>
+<input type="text" value="155cm" readonly>
+
+<span class="label">weight:</span>
+<input type="text" value="43" readonly>
+
+
+            
+
+        </div>
+    </div>
+
+    <div class="card row">
+    <div class="box" style="flex:1 1 100%; background-color: #ffffff; padding: 15px; box-shadow: 0px 2px 8px rgba(0,0,0,0.1); border-radius: 10px;">
+        <span class="label" style="font-size: 20px; font-weight: bold;">Fun Facts About Me:</span>
+        <ul style="margin-top: 10px; line-height: 1.8;">
+            <li>I love dancing — it helps me express my emotions freely and keeps me active.</li>
+            <li>I’m a big basketball fan and enjoy playing it during my free time.</li>
+            <li>People say I’m friendly and easy to get along with.</li>
+            <li>I enjoy spending time outdoors, especially exploring new places with friends.</li>
+            <li>Music always boosts my mood — I can’t go a day without it!</li>
+        </ul>
+    </div>
+</div>
+
+</div>
+<div class="box">
+    <span class="label">My Favorites:</span>
+    <p><strong>Food:</strong> Momo</p>
+    <p><strong>Color:</strong> Pink</p>
+    <p><strong>Pet:</strong> Cat</p>
+    <p><strong>Anime:</strong> Koruko</p>
+    <p><strong>Sports:</strong> Basketball</p>
+    <p><strong>Subject:</strong> ICT</p>
+</div><br>
+
+
+    <div class="card box full-width" style="padding: 20px; background-color: #ffffff; border-radius: 10px; box-shadow: 0px 2px 8px rgba(0,0,0,0.1);">
+    <span class="label">What I Love to Do in Free Time:</span>
+    <p style="font-size: 1.1em; line-height: 1.6; color: #333;">
+        In my free time, I play basketball with friends, watch animes and I enjoy trying new things and making the most of every moment of my free time!
+    </p>
+</div>
+
+    <a class="btn" href="{% url 'index' %}">Back to Learning Journey</a>
+</div>
+
+<footer>
+    sangaypem/17975595 &copy; 2025
+</footer>
+
+</body>
+</html>

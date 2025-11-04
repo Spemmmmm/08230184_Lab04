@@ -1,0 +1,157 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Learning Journey - Sangay Pem</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ffe6f0, #ffccdd);
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #ff69b4;
+            color: white;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+
+        section {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: #fff0f5;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            color: #ff1493;
+            margin-top: 0;
+        }
+
+        section p {
+            line-height: 1.6;
+        }
+
+        .image-placeholder {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+
+        .image-placeholder img {
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .button-group {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 5px 10px;
+            padding: 12px 25px;
+            background-color: #ff69b4;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ff1493;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #ffb6c1;
+            color: white;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+            box-shadow: 0px -2px 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Learning Journey</h1>
+</header>
+
+<!-- Buttons: Home and About Me -->
+<div class="button-group">
+    <a class="btn" href="{% url 'index' %}">Home</a>
+    <a class="btn" href="{% url 'about_me' %}">About Me</a>
+</div>
+
+<section>
+    <h2>My Time at Samtse College of Education</h2>
+    <p>My time at Samtse College of Education has been full of learning, growth, and meaningful experiences both inside and outside the classroom.</p>
+    <div class="image-placeholder">
+        <img src="{% static 'spJourney/images/sce.jpg' %}" alt="Samtse College of Education" width="400">
+    </div>
+</section>
+
+<section>
+    <h2>My Goals</h2>
+    <p>To become a confident, kind, and creative teacher who can inspire students and make learning enjoyable.</p>
+</section>
+
+<section>
+    <h2>What I Learned</h2>
+    <p>I learned to plan lessons, manage time, and work well with others. College life also taught me patience, independence, and teamwork.</p>
+</section>
+
+<section>
+    <h2>Challenges</h2>
+    <p>Balancing studies, personal life, and responsibilities was not always easy, but every challenge made me stronger and more focused.</p>
+</section>
+
+<section>
+    <h2>Memorable Moments</h2>
+    <div class="image-placeholder" style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+        <img src="{% static 'spJourney/images/first.jpg' %}" alt="Memorable Moment 1" width="300">
+        <img src="{% static 'spJourney/images/second.jpg' %}" alt="Memorable Moment 2" width="300">
+    </div>
+    <p>Taking part in college events, teaching practice, and spending time with friends made my journey unforgettable.</p>
+</section>
+
+<section>
+    <h2>Reflection</h2>
+    <p>This journey changed how I see learning and teaching. It helped me grow as a person and prepared me for real-life experiences.</p>
+</section>
+
+<section>
+    <h2>🌸 Looking Ahead</h2>
+    <p>I look forward to using what I’ve learned to guide, support, and inspire my future students.</p>
+</section>
+
+<section>
+    <h2>Admin Interface</h2>
+    <div class="image-placeholder">
+        <img src="{% static 'spJourney/images/Screenshot.png' %}" alt="Screenshot" width="800">
+    </div>
+</section>
+
+<footer>
+    sangaypem/17975595 &copy; 2025
+</footer>
+
+</body>
+</html>
